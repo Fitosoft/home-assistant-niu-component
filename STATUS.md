@@ -43,7 +43,7 @@ Updated 2026-12-08.
   device IDs also matched. The HA template reports visible entity and device
   identity, rather than the registry unique IDs.
 - The camera dialog displayed a black screen and stayed at “Connecting”
-  on both versions. Camera entity migration passed, but image delivery is
-  still unverified. The simulator serves a 1-by-1 PNG at /track.png.
-  Check the HA camera proxy and the mock server request log before
-  diagnosing the integration. Then test the second vehicle, reload and restart.
+  on both versions. On 2.2.0b1, a fresh request to the HA camera proxy returned
+  HTTP 200, image/png and 68 bytes, consistent with the simulator's 1-by-1 PNG.
+  The simulated still-image endpoint works. The camera dialog remains open
+  for investigation. Next test the second vehicle, reload and restart.
