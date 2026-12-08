@@ -68,3 +68,8 @@ tests and the simulator self-test passed. The Windows Podman migration,
 reload, restart and still-image checks above apply to 543ba5f. Repeat the
 camera smoke test with fd891da before the production backup and trial.
 The dialog observation and independent review remain open.
+- Both fd891da still-image requests passed (HTTP 200, image/png, 68 bytes).
+  The user-facing dialog still shows Connecting. Hold the production trial
+  until normal dialog use is verified. The mock PNG decodes to one opaque
+  black pixel. Compare the stream part headers and bytes with a visible
+  fixture before attributing the symptom to the integration or frontend.
