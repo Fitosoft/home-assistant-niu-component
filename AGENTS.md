@@ -28,6 +28,21 @@ unnecessary abstractions.
 
 If a test cannot be executed, explain why.
 
+## Session continuity and current model choice
+
+- Read [STATUS.md](STATUS.md) on the fork branch before resuming the beta work.
+  On other branches, read it with `git show local/vibe-coding:STATUS.md` or
+  fetch the branch from the personal fork first.
+- Keep durable working rules here. Update STATUS.md after material decisions,
+  tests, or blockers with the tested revisions, results, and next step. Commit
+  and push those notes to the fork-only branch so a new session can resume.
+  Keep credentials, backups, vehicle identifiers and private telemetry out of Git.
+- Use GPT-6.2 Sol with Medium reasoning for routine coding, TDD and drafting.
+  Use GPT-6.2 Astra with Low reasoning as the current starting point for code
+  reviews, since this client offers no Sol High. Raise Astra to Medium if the
+  migration or test evidence requires more analysis. Revisit as the model
+  choices change.
+
 ## Ponytail principles
 
 Source: <https://github.com/DietrichGebert/ponytail>, especially its
@@ -122,13 +137,16 @@ separate `release/2.2.0b1` branch. Follow this order:
 1. The assistant performs a final code review of the combined release branch.
    Check the full affected behavior, tests, and migrations. Report findings and
    resolve blocking problems using strict TDD.
-2. Test the combined version in a real Home Assistant instance connected to the
-   local NIU simulator from PR #80. Include setup, two vehicles, existing-entry
-   migration, camera identity, reload, and restart.
-3. Make a Home Assistant backup before changing the user's real installation.
-   Confirm that the backup is available. Then test with the user's real Home
-   Assistant installation and NIU vehicle, including sensors and the route
-   camera. Do not change that installation before the backup step is complete.
+2. In an isolated local Podman environment, use the NIU simulator with the
+   latest stable Home Assistant version. The current target is 2026.12.1.
+   Start on NIU 2.1.10, create and verify a backup, then upgrade to the beta.
+   Check setup, two vehicles, migration, entity IDs, device and camera identity,
+   reload and restart. Record the results before touching production.
+3. After the isolated test passes, arrange the production trial with the user.
+   Confirm that a current Home Assistant backup is available before updating.
+   Compare existing devices, entities and automations before and after the
+   migration. Record fresh telemetry and camera updates separately when the
+   NIU e-moped can report again.
 4. Record the exact tested commit, Python and Home Assistant versions, test
    cases, results, and limits. List reviews that happened and reviews that are
    still open or did not happen. Never treat silence as approval or simulated
@@ -138,7 +156,8 @@ separate `release/2.2.0b1` branch. Follow this order:
    exact invitation texts for the user's review before posting. Keep the stable
    release separate from beta changes.
 6. Create and pin a GitHub discussion with the user's approved text. Include
-   HACS beta setup, the exact version to install, backup and restore guidance,
+   Home Assistant Marketplace beta setup, a legacy HACS path where relevant,
+   the exact version to install, backup and restore guidance,
    test steps, known limits, and how to report issues. Link it from the release
    and test invitations. Prepare the discussion with the release so users have
    working instructions when testing starts.

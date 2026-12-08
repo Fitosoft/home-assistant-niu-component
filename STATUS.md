@@ -1,0 +1,34 @@
+# NIU 2.2.0b1 status
+
+Updated 2026-12-08.
+
+- Upstream is `marcelwestrahome/home-assistant-niu-component`. The personal
+  fork is `Fitosoft/home-assistant-niu-component`.
+- Stable NIU is 2.1.10. Beta candidate `543ba5f` is on the fork branch
+  `release/2.2.0b1`. It includes PRs #80 (NIU simulator), #81 (vehicle
+  selection and migration) and #86 (last-trip camera).
+- All 49 unit tests passed on `543ba5f` in Cloud. Earlier local Podman tests
+  covered parts of #81. The user ran a build matching #86 at `041570a` with
+  their NIU e-moped and reported correct last-trip images and sensor values.
+  The combined candidate still needs the final review and upgrade test.
+- Next test is 2.1.10 to 2.2.0b1 on Home Assistant 2026.12.1 with the NIU
+  simulator. Use the existing Compose setup and pin
+  `HA_IMAGE=ghcr.io/home-assistant/home-assistant:2026.12.1`. Use a separate
+  local Podman configuration volume. Cloud currently lacks Podman and access
+  to its Docker daemon failed. See the candidate branch's `podman/README.md`.
+- Once the isolated upgrade passes, arrange the production trial with the
+  user and verify a fresh backup first. The battery is removed for winter.
+  Registry changes can be checked if the integration can still load, but
+  fresh SOC and trip images may have to wait for the vehicle to report again.
+- Planned discussion title is “Test NIU 2.2.0b1 in Home Assistant”. Use
+  Marketplace wording from HA 2026.11 onward. The official integration
+  documentation places the opt-in on the repository device page under
+  Settings > Devices & services > Marketplace. Enable the Pre-release
+  entity and then turn on the switch. Verify the NIU installation path in
+  the test environment. See https://www.home-assistant.io/integrations/marketplace/.
+- Prepare a B1 English release, discussion and invitations for review. Include
+  everyone recently active in relevant issues and PRs, including those who can
+  test when their vehicles return to service. Track missing independent
+  review and live telemetry. Keep a forward-fix path for beta reports and
+  explain that a full backup restore is the recovery option if needed.
+  Publication requires the user's approval.
