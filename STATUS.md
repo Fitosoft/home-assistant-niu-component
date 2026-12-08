@@ -32,3 +32,18 @@ Updated 2026-12-08.
   review and live telemetry. Keep a forward-fix path for beta reports and
   explain that a full backup restore is the recovery option if needed.
   Publication requires the user's approval.
+
+## Windows Podman upgrade test on 2026-12-08
+
+- HA 2026.12.1, Podman 6.1.0, podman-compose 1.6.0, rootless WSL machine.
+  The user verified 2.2.0b1 in the running container's NIU manifest.
+- Compared before and after reports for one simulated dual-battery vehicle.
+  Only the timestamps changed. All 27 sensor entities and the camera kept
+  their entity IDs, states and device assignment. The config entry and
+  device IDs also matched. The HA template reports visible entity and device
+  identity, rather than the registry unique IDs.
+- The camera dialog displayed a black screen and stayed at “Connecting”
+  on both versions. Camera entity migration passed, but image delivery is
+  still unverified. The simulator serves a 1-by-1 PNG at /track.png.
+  Check the HA camera proxy and the mock server request log before
+  diagnosing the integration. Then test the second vehicle, reload and restart.
