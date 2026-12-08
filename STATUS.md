@@ -58,3 +58,13 @@ Updated 2026-12-08.
   all three snapshots. Both config entries and device IDs remained distinct.
   Battery A stayed at 78% for vehicle one and 54% for vehicle two.
   The camera dialog observation remains open.
+
+## Candidate update after review
+
+The fork release branch now points to fd891da. Review found that the camera
+reader indexed data[0] before its helper could handle a nested data.items list.
+A regression test failed with None, then passed after the fix. All 50 unit
+tests and the simulator self-test passed. The Windows Podman migration,
+reload, restart and still-image checks above apply to 543ba5f. Repeat the
+camera smoke test with fd891da before the production backup and trial.
+The dialog observation and independent review remain open.
