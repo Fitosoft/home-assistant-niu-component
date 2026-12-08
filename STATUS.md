@@ -99,3 +99,10 @@ signature. The still endpoint also returned HTTP 200 and valid JPEG bytes.
 This capture was after the browser attempt and does not verify the MIME
 type of the first frame after a cold start or what Chrome actually read.
 Next inspect the affected browser request for response headers and bytes.
+
+Chrome Incognito DevTools showed both the camera image request and its
+service-worker fetch pending at 0.0 kB. The installed frontend worker routes
+camera_proxy_stream through fetch(request) after checking credentials. Its
+handler does not read the response body. The timing phase and whether
+response headers arrived in this browser remain unknown. Compare the same
+request with a verified service-worker bypass and inspect the Timing tab.
