@@ -52,3 +52,9 @@ Updated 2026-12-08.
 - A direct Podman restart of the HA container failed on a stopped dependency.
   Repeat the restart test with Compose down and up using the same project and
   named volume. Reload and restart registry comparisons are still pending.
+- Completed the two-vehicle reload and Compose restart test on 2.2.0b1.
+  Prepare exited successfully. HA and the NIU simulator were running.
+  All 56 reported entity IDs, states and device assignments matched across
+  all three snapshots. Both config entries and device IDs remained distinct.
+  Battery A stayed at 78% for vehicle one and 54% for vehicle two.
+  The camera dialog observation remains open.
