@@ -91,3 +91,11 @@ embedded browser showed Live there. HA 2026.12.1 sends the first static
 frame twice and suppresses further identical frames. The earlier capture of
 two parts therefore matches the server implementation. Next compare the
 same route encoded as JPEG at the same mock URL in the affected browser.
+
+JPEG comparison: the user still saw Connecting in Chrome Incognito. A
+separate authenticated request to the same camera returned HTTP 200 and
+two multipart frames, each labeled image/jpeg with 9414 bytes and a JPEG
+signature. The still endpoint also returned HTTP 200 and valid JPEG bytes.
+This capture was after the browser attempt and does not verify the MIME
+type of the first frame after a cold start or what Chrome actually read.
+Next inspect the affected browser request for response headers and bytes.
