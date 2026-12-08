@@ -73,3 +73,14 @@ The dialog observation and independent review remain open.
   until normal dialog use is verified. The mock PNG decodes to one opaque
   black pixel. Compare the stream part headers and bytes with a visible
   fixture before attributing the symptom to the integration or frontend.
+
+## Windows camera dialog check, 2026-12-09
+
+On the fd891da lab candidate (HA 2026.12.1), the embedded browser showed
+Live with the original black pixel on vehicle two. Replaced only the lab
+fixture with a static 480 x 240 PNG route at the same URL. Rebuilt the mock
+and restarted Compose with the existing volume. Opening Last Track Camera
+from each device page showed the blue route and green Live indicator,
+including the first device-page check after restart. No integration change.
+Next compare the same visible fixture in the Chrome or Edge session that
+previously stayed on Connecting. The cause of that difference is still open.
