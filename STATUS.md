@@ -47,3 +47,8 @@ Updated 2026-12-08.
   HTTP 200, image/png and 68 bytes, consistent with the simulator's 1-by-1 PNG.
   The simulated still-image endpoint works. The camera dialog remains open
   for investigation. Next test the second vehicle, reload and restart.
+- The second simulated vehicle also returned HTTP 200, image/png and 68 bytes
+  from its HA still-image endpoint. Its camera dialog also stayed at “Connecting”.
+- A direct Podman restart of the HA container failed on a stopped dependency.
+  Repeat the restart test with Compose down and up using the same project and
+  named volume. Reload and restart registry comparisons are still pending.
