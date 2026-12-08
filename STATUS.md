@@ -84,3 +84,10 @@ from each device page showed the blue route and green Live indicator,
 including the first device-page check after restart. No integration change.
 Next compare the same visible fixture in the Chrome or Edge session that
 previously stayed on Connecting. The cause of that difference is still open.
+
+Chrome comparison: on the same second device page the user saw the colored
+PNG in the preview, but the normal dialog stayed black on Connecting. The
+embedded browser showed Live there. HA 2026.12.1 sends the first static
+frame twice and suppresses further identical frames. The earlier capture of
+two parts therefore matches the server implementation. Next compare the
+same route encoded as JPEG at the same mock URL in the affected browser.
