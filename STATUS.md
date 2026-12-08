@@ -106,3 +106,11 @@ camera_proxy_stream through fetch(request) after checking credentials. Its
 handler does not read the response body. The timing phase and whether
 response headers arrived in this browser remain unknown. Compare the same
 request with a verified service-worker bypass and inspect the Timing tab.
+
+Chrome's Timing tab shows Connection start / Stalled for the worker fetch,
+with no request-sent or response phase shown. At one sampling point the
+Chrome process had seven established loopback connections to port 8123.
+Both localhost and 127.0.0.1 returned HTTP 200 over HTTP/1.1 and connected
+to the same loopback address. Connection reuse or contention is plausible,
+but the socket count alone cannot identify the cause. Next test the camera
+in the affected Chrome over 127.0.0.1 as a separate origin.
