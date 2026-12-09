@@ -140,3 +140,15 @@ The user recorded the installed versions, entity migration report, dashboard
 SOC and camera preview, and confirmed the external S3 backup and key.
 The user approved the production trial of fd891da. Installation and
 post-upgrade verification are pending. Publication requires separate approval.
+
+## Production migration result, 2026-12-09
+
+The user installed the fd891da package on production, confirmed manifest
+version 2.2.0b1 and restarted HA. Compared the before and after reports:
+all 25 sensors and the camera retained their entity IDs, states and device
+assignment. The config entry and device ID matched. Only the recorded
+version, timestamp and whitespace changed. The user confirmed the existing
+dashboard and last-trip preview still worked. Fresh vehicle telemetry and
+a new trip image remain untested while the vehicle is stored for winter.
+The production migration check passed. Public release and posts await
+separate approval.
