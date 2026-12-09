@@ -128,7 +128,8 @@ No NIU change is justified by this symptom alone. A production trial remains
 a separate decision and requires a verified backup before any upgrade.
 
 The user also observed Connecting in the existing production NIU camera
-dialog. This was an observation of the installed setup, not a beta upgrade
-test. Still-image availability and the production stream response were not
-verified. The built-in Local File comparison remains the evidence that the
-same symptom can occur independently of the NIU integration.
+dialog. The existing production setup showed the correct real trip image in
+the device-page preview, as the lab did with its test image. This verifies
+the visible preview. A fresh production image fetch and the production stream
+response were not measured. The built-in Local File comparison shows that the
+same dialog symptom can occur independently of the NIU integration.
