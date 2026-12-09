@@ -133,3 +133,10 @@ the device-page preview, as the lab did with its test image. This verifies
 the visible preview. A fresh production image fetch and the production stream
 response were not measured. The built-in Local File comparison shows that the
 same dialog symptom can occur independently of the NIU integration.
+
+## Production trial authorization, 2026-12-09
+
+The user recorded the installed versions, entity migration report, dashboard
+SOC and camera preview, and confirmed the external S3 backup and key.
+The user approved the production trial of fd891da. Installation and
+post-upgrade verification are pending. Publication requires separate approval.
