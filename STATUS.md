@@ -170,3 +170,32 @@ Its tag points to fd891da and the latest stable release remains 2.1.10.
 Cloud attempts to post the approved comments on #82 and #86 both received
 HTTP 403. Use the authorized local login and check for duplicates first.
 The Marketplace installation test and wider invitations are pending.
+
+## Marketplace upgrade on Windows
+
+HA 2026.12.1, isolated project niu-marketplace-beta on loopback port 8125,
+with a new volume and no prepare service. Added the upstream repository
+by link after connecting GitHub in Marketplace. Installed 2.1.10 from its
+repository page and verified the manifest. Used a separate simulator and
+changed only the two NIU base URLs after the download, before setup.
+Saved the pre-update registry and a copy of the test configuration.
+
+With prereleases excluded, the repository showed installed 2.1.10 and no
+update. Repository menu > Include pre-releases > Include offered 2.2.0b1.
+Update opened a dialog showing the GitHub release notes inline and a
+direct link before installation. The existing release also describes
+the route via the prerelease entity. The repository menu is the tested route.
+Installed via that dialog, verified 2.2.0b1 in UI and manifest, reapplied
+the two simulator URLs to the new download, and restarted the container.
+All 28 entity IDs retained their device and config-entry links, including
+sensor.niu_e_scooter_niu_scooter_mock_niu_one_batterychargea and
+camera.niu_e_scooter_mock_niu_one_last_track_camera.
+Battery A showed 78 percent and the camera dialog showed Live in the embedded
+browser. No new live-vehicle test was performed.
+
+Confirmed existing personal invitations:
+- https://github.com/marcelwestrahome/home-assistant-niu-component/issues/82#issuecomment-7536636509
+- https://github.com/marcelwestrahome/home-assistant-niu-component/pull/86#issuecomment-7536637275
+
+Discussions are disabled. The wider invitation and a central feedback issue
+need review of the exact text, recipient list, and destination before posting.
