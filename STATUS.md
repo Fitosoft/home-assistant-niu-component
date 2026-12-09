@@ -152,3 +152,12 @@ dashboard and last-trip preview still worked. Fresh vehicle telemetry and
 a new trip image remain untested while the vehicle is stored for winter.
 The production migration check passed. Public release and posts await
 separate approval.
+
+## Release authorization, 2026-12-09
+
+The user approved publishing fd891da as upstream pre-release 2.2.0b1 and
+posting comments after publication. The cloud GitHub integration returned
+HTTP 403 on release creation. No beta release or tag was found afterwards.
+Discussions are disabled upstream. The prepared release body includes the
+approved Marketplace instructions directly. Use an authorized upstream login
+for publication, verify the tag and stable channel, then post invitations.
