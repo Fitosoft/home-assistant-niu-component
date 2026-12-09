@@ -202,3 +202,6 @@ tested Marketplace instructions were published in the central feedback issue:
 https://github.com/marcelwestrahome/home-assistant-niu-component/issues/93.
 It mentions dathosim, marcelwestrahome, robbinonline, scapman and syssi.
 The existing personal invitations above were kept separate.
+An approved follow-up invited Daniel120475, ionni73, guilhem, doneltremp,
+cristoforocervino and alexruperez without repeating earlier mentions:
+https://github.com/marcelwestrahome/home-assistant-niu-component/issues/93#issuecomment-7536970507.
