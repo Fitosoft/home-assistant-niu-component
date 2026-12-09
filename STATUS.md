@@ -161,3 +161,12 @@ HTTP 403 on release creation. No beta release or tag was found afterwards.
 Discussions are disabled upstream. The prepared release body includes the
 approved Marketplace instructions directly. Use an authorized upstream login
 for publication, verify the tag and stable channel, then post invitations.
+
+## Publication and outreach, 2026-12-09
+
+The user confirmed the upstream pre-release is public at
+https://github.com/marcelwestrahome/home-assistant-niu-component/releases/tag/2.2.0b1.
+Its tag points to fd891da and the latest stable release remains 2.1.10.
+Cloud attempts to post the approved comments on #82 and #86 both received
+HTTP 403. Use the authorized local login and check for duplicates first.
+The Marketplace installation test and wider invitations are pending.
