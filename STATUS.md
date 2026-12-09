@@ -197,5 +197,8 @@ Confirmed existing personal invitations:
 - https://github.com/marcelwestrahome/home-assistant-niu-component/issues/82#issuecomment-7536636509
 - https://github.com/marcelwestrahome/home-assistant-niu-component/pull/86#issuecomment-7536637275
 
-Discussions are disabled. The wider invitation and a central feedback issue
-need review of the exact text, recipient list, and destination before posting.
+Discussions are disabled. After user approval, the wider invitation and
+tested Marketplace instructions were published in the central feedback issue:
+https://github.com/marcelwestrahome/home-assistant-niu-component/issues/93.
+It mentions dathosim, marcelwestrahome, robbinonline, scapman and syssi.
+The existing personal invitations above were kept separate.
