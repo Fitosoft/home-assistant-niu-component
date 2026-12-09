@@ -114,3 +114,8 @@ Both localhost and 127.0.0.1 returned HTTP 200 over HTTP/1.1 and connected
 to the same loopback address. Connection reuse or contention is plausible,
 but the socket count alone cannot identify the cause. Next test the camera
 in the affected Chrome over 127.0.0.1 as a separate origin.
+
+Chrome Incognito also stayed on Connecting over 127.0.0.1 and over the
+Windows WLAN address via a temporary TCP relay. Removed the relay and
+verified loopback HA still responds. Added a built-in Local File camera
+in the lab using the same JPEG to compare the native camera dialog in Chrome.
