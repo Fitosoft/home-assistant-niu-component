@@ -119,3 +119,10 @@ Chrome Incognito also stayed on Connecting over 127.0.0.1 and over the
 Windows WLAN address via a temporary TCP relay. Removed the relay and
 verified loopback HA still responds. Added a built-in Local File camera
 in the lab using the same JPEG to compare the native camera dialog in Chrome.
+
+The built-in Local File camera also showed a black dialog and Connecting
+in Chrome Incognito on 127.0.0.1. This reproduces the symptom without the
+NIU camera implementation. The embedded browser previously showed both NIU
+camera images and Live. The underlying browser/HA stream issue remains open.
+No NIU change is justified by this symptom alone. A production trial remains
+a separate decision and requires a verified backup before any upgrade.
