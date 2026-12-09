@@ -126,3 +126,9 @@ NIU camera implementation. The embedded browser previously showed both NIU
 camera images and Live. The underlying browser/HA stream issue remains open.
 No NIU change is justified by this symptom alone. A production trial remains
 a separate decision and requires a verified backup before any upgrade.
+
+The user also observed Connecting in the existing production NIU camera
+dialog. This was an observation of the installed setup, not a beta upgrade
+test. Still-image availability and the production stream response were not
+verified. The built-in Local File comparison remains the evidence that the
+same symptom can occur independently of the NIU integration.
