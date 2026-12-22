@@ -205,3 +205,20 @@ The existing personal invitations above were kept separate.
 An approved follow-up invited Daniel120475, ionni73, guilhem, doneltremp,
 cristoforocervino and alexruperez without repeating earlier mentions:
 https://github.com/marcelwestrahome/home-assistant-niu-component/issues/93#issuecomment-7536970507.
+
+## Follow-up after outreach
+
+GitHub still lists 2.1.10 as stable and 2.2.0b1 as a prerelease at
+fd891da084313a0a46257d6dc890926c2f0212e2. In #93, ionni73 reported a
+successful login, Daniel120475 reported success without naming a test step,
+and cristoforocervino reported that it looked good and attached a screenshot.
+These reports do not establish the version and full test scope for each
+setup. Fresh production telemetry and a new trip image remain unverified.
+
+The follow-up asks beta testers to check fresh sensor values and the
+preview of a new trip, and welcomes reports from accounts with two vehicles:
+https://github.com/marcelwestrahome/home-assistant-niu-component/issues/93#issuecomment-7963925142
+
+TPMS remains separate. PR #94 is open without assignment or review request.
+The author reports both endpoints worked on an NQiX 500 with TYQ-31 sensors.
+Comparison with the NIU app remains unchecked in the PR checklist.
