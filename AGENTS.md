@@ -60,6 +60,18 @@ Source: <https://github.com/DietrichGebert/ponytail>, especially its
 The strict TDD workflow above applies to every behavioral change or bug fix.
 Documentation-only changes do not require a manufactured RED test.
 
+## Vehicle terminology
+
+- Use "vehicle" or "NIU vehicle" in code,
+  documentation and communication.
+- Do not use "scooter" as a generic term.
+  NIU also supports mopeds and motorcycles.
+- Use model-specific terminology where appropriate.
+- Preserve existing identifiers and configuration
+  keys for backward compatibility.
+- Do not rename existing entities solely to
+  improve terminology.
+
 ## Local Python environment and tests
 
 Work from the repository root. Match the Python 3.12 version used by
