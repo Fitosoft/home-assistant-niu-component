@@ -254,3 +254,21 @@ Comparison with the NIU app remains unchecked in the PR checklist.
   publication requires explicit approval.
 - The user approved using GitHub-generated release notes, including
   contributor credit and the appropriate previous (pre-)release baseline.
+
+## NIU 2.2.0b2 production smoke test, 2026-12-30
+
+- Installed commit 97f987a8f66d93c772af1df51d329b609a57590b
+  on Home Assistant OS from the personal fork.
+- Verified installed files against the Git checkout.
+- Full HA backup and separate component backup available.
+- HA configuration check and restart successful.
+- Battery charge and total mileage restored and confirmed
+  as plausible by the vehicle user.
+- Five consecutive successful coordinator updates,
+  averaging 1.12 seconds, without logged errors.
+- Live last-track thumbnail retrieval successful.
+- Production smoke test passed.
+- BatteryGrade, TimesCharged, Distance and RidingTime
+  remain open for further real-vehicle testing.
+- Keep debug logging enabled until the next driving test.
+- Upstream publication requires separate approval.
