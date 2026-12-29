@@ -222,3 +222,35 @@ https://github.com/marcelwestrahome/home-assistant-niu-component/issues/93#issue
 TPMS remains separate. PR #94 is open without assignment or review request.
 The author reports both endpoints worked on an NQiX 500 with TYQ-31 sensors.
 Comparison with the NIU app remains unchecked in the PR checklist.
+
+## NIU 2.2.0b2 API regression follow-up, 2026-12-29
+
+- Production files identify 2.2.0b1 at fd891da; Marketplace reported 2.1.10,
+  so the installed-version display is not reliable for this installation.
+- Issues #98 and #99 concern the v5 API changes and missing battery data.
+  PR #98 by override80 is included in the fork-only 2.2.0b2 candidate at
+  97f987a8f66d93c772af1df51d329b609a57590b. Keep the original contribution
+  and coordinate upstream integration instead of duplicating the PR.
+- The candidate changes the battery and overall tally requests, maps the
+  v5 battery fields to the existing layout, and returns None for empty
+  battery strings. Sensor definitions and entity/device IDs are unchanged.
+- Five regression tests were run RED then GREEN; all 55 unit tests passed
+  locally. GitHub Unit tests, hassfest and HACS checks passed on 97f987a.
+  Positive external reports concern the API patch, not necessarily this
+  exact candidate.
+- Assistant and user code reviews found no blocker. Live API behavior,
+  actual battery grade and single-battery telemetry remain to be checked.
+- The agreed test approach is direct production testing after backup rather
+  than setting up Podman on the current Windows computer: Podman/Docker CLI
+  was not found and mocks cannot validate the real NIU API. The earlier
+  b1 migration test is not a b2 smoke test.
+- The user confirmed the local full HA backup is complete. External backup
+  upload was still in progress at the last report. Before installation,
+  keep a separate copy of the current NIU component; prefer a targeted
+  rollback or forward fix and reserve full restore for an emergency.
+- Production installation and verification of b2 are still pending. No
+  upstream merge, public comment, or upstream release is approved by
+  this status entry. The fork pre-release already exists; further
+  publication requires explicit approval.
+- The user approved using GitHub-generated release notes, including
+  contributor credit and the appropriate previous (pre-)release baseline.

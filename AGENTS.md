@@ -115,6 +115,30 @@ GitHub metadata; do not infer the parent from a repository name alone.
   drafts or later changes to the wording. A request to draft is not permission
   to post.
 
+- Obtain explicit user approval before any external GitHub write action,
+  including pushes to the fork or upstream, merges, comments, reviews,
+  invitations, tags, releases and pre-releases. State the target, scope and
+  exact public-facing text in advance. Approval of local work or testing is
+  not approval to publish. Do not publish a release or pre-release before
+  the agreed local and production checks are complete, unless the user
+  explicitly approves an exception.
+
+## Release notes
+
+- Use GitHub-generated release notes as the standard
+  format for releases and pre-releases.
+- Preserve the "What's Changed", "New Contributors"
+  (when applicable), and "Full Changelog" sections.
+- Credit contributors and link their pull requests.
+- Compare stable releases with the previous stable
+  release and pre-releases with the previous relevant
+  (pre-)release.
+- Add testing instructions, known issues, and rollback
+  guidance where appropriate.
+- Verify completeness and accuracy of generated notes.
+- Obtain explicit user approval of the release and its
+  final release notes before publication.
+
 ## Upstream collaboration and PR handling
 
 - The user reports that the repository owner made them a co-owner of the
