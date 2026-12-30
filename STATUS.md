@@ -283,3 +283,5 @@ Comparison with the NIU app remains unchecked in the PR checklist.
   master is unchanged. No PR was merged.
 - Published the approved beta-testing announcement in #93:
   https://github.com/marcelwestrahome/home-assistant-niu-component/issues/93#issuecomment-8204398392
+
+The user installed official 2.2.0b2 through Marketplace and reports that it continues to work as before. #98 and #99 test comments were published and verified. ROADMAP.md contains the approved development and recovered historical plans. The next step is to seek timely independent review and prepare upstream integration, then publish stable 2.2.0 subject to approval and absence of relevant regressions.
