@@ -223,3 +223,12 @@ a proposal, not permission to publish.
 - Review the texts with the user and obtain release approval before publishing.
   Do not describe an update as risk-free: installation can still need a Home
   Assistant restart, even when integration behavior has not changed.
+
+## Issue and pull request maintenance
+- Close fixed and confirmed issues with a link to the solution.
+- Close duplicate issues with a link to the primary issue.
+- Ask for missing information before closing a report. If there is no response after 14–30 days, close it with an explanation and welcome new evidence or reopening.
+- Keep useful feature requests open even when they are inactive.
+- Close superseded PRs with a link to the integrated replacement; merge ready, tested PRs after approval rather than closing them unmerged.
+- Prefer reliable authenticated GitHub CLI or direct connector operations over browser automation. Verify external writes and retain all approval requirements.
+- Read ROADMAP.md together with STATUS.md at the start of a session.
