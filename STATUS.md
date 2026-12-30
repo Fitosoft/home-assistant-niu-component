@@ -272,3 +272,14 @@ Comparison with the NIU app remains unchecked in the PR checklist.
   remain open for further real-vehicle testing.
 - Keep debug logging enabled until the next driving test.
 - Upstream publication requires separate approval.
+
+## NIU 2.2.0b2 upstream publication, 2026-12-30
+
+- Published the approved pre-release in the upstream repository:
+  https://github.com/marcelwestrahome/home-assistant-niu-component/releases/tag/2.2.0b2
+- Verified the release tag and upstream branch `release/2.2.0b2` point to
+  `97f987a8f66d93c772af1df51d329b609a57590b`.
+- Verified that 2.1.10 remains the latest stable release and upstream
+  master is unchanged. No PR was merged.
+- Published the approved beta-testing announcement in #93:
+  https://github.com/marcelwestrahome/home-assistant-niu-component/issues/93#issuecomment-8204398392
